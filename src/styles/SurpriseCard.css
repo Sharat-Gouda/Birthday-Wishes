@@ -1,0 +1,148 @@
+.surprise-card-container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+}
+
+.surprise-card {
+    background: white;
+    border-radius: 30px;
+    padding: 3rem;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+    text-align: center;
+    z-index: 10;
+}
+
+.card-content {
+    position: relative;
+    z-index: 11;
+}
+
+.card-emoji {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.card-title {
+    font-size: 2.5rem;
+    color: #ff69b4;
+    margin-bottom: 1.5rem;
+    font-weight: 900;
+}
+
+.card-message {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+.heart-rain {
+    position: relative;
+    height: 200px;
+    margin: 2rem 0;
+    background: linear-gradient(135deg, rgba(255, 105, 180, 0.1), rgba(255, 20, 147, 0.1));
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.music-btn,
+.replay-btn {
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.music-btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+.music-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(102, 126, 234, 0.5);
+}
+
+.replay-btn {
+    background: linear-gradient(135deg, #f5576c, #f093fb);
+    color: white;
+    box-shadow: 0 8px 20px rgba(245, 87, 108, 0.3);
+}
+
+.replay-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(245, 87, 108, 0.5);
+}
+
+.sparkle {
+    position: absolute;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .surprise-card {
+        padding: 2rem;
+        border-radius: 20px;
+    }
+
+    .card-emoji {
+        font-size: 3rem;
+    }
+
+    .card-title {
+        font-size: 1.8rem;
+    }
+
+    .card-message {
+        font-size: 0.95rem;
+    }
+
+    .music-btn,
+    .replay-btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .card-buttons {
+        gap: 0.5rem;
+    }
+}
